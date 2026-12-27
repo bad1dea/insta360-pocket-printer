@@ -41,8 +41,8 @@ if it can't tell what happened it says so and stops.
 
 Everything here comes from one printer (model CINSEBGC, firmware V1.02.14) and two kinds of cartridge.
 
-- An earlier version of this code printed real photos from Linux. I've since rewritten the resend and reconnect parts,
-  and this version has only run against the fake printer in `tests/`.
+- It prints real photos from Linux. I haven't cut the connection in the middle of a real print since rewriting the
+  resend and reconnect parts, so those have only run against the fake printer in `tests/`.
 - Decoding and encoding match the official app: all 384 frames in two recordings of it come out byte for byte the same.
 - I haven't tried it on macOS or Windows. bleak supports both.
 
