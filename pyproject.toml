@@ -1,0 +1,21 @@
+[project]
+name = "openpocketprint"
+version = "0.1.0"
+description = "Print to the Insta360 Pocket Printer over Bluetooth, without the Insta360 app"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["bleak>=0.22", "pillow>=10"]
+
+[project.scripts]
+openpocketprint = "openpocketprint.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tools"]
