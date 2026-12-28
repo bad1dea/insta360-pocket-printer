@@ -3,7 +3,8 @@
 Print to the Insta360 Pocket Printer from a computer, over Bluetooth, without the Insta360 app. A small Python
 command line tool, plus notes on the protocol the printer speaks. Not affiliated with Insta360.
 
-On an iPhone or iPad, use [Frameout](https://khuo.ng/apps/frameout), my app for the same printer.
+I also made an iPhone and iPad app for the same printer, called Frameout. How I figured all of this out is
+[in this note](https://decompile.rs/notes/i-just-wanted-to-print-a-photo/).
 
 ## Printing
 
